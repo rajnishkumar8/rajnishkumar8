@@ -13,10 +13,10 @@ I am an execution-driven Business Analyst transitioning into Product Management.
 
 ### 🛠️ Core Stack & Tools
 <p align="left">
+  <img src="https://img.shields.io/badge/Product-Jira_%7C_Confluence-0052CC?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Analysis-SQL_%7C_Power_BI_%7C_Excel-11557c?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Product-Jira_%7C_Confluence_%7C_Postman-0052CC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Development-JavaScript_%7C_React_%7C_Node.js-F7DF1E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Foundations-HTML5_%7C_CSS3_%7C_C++-E34F26?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/API_Testing-Postman-FF6C37?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Methodologies-Agile_%7C_Scrum-E34F26?style=for-the-badge" />
 </p>
 
 ### 📫 Let's Connect
